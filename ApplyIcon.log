@@ -1,0 +1,49 @@
+[2026-07-07 19:36:07] Started. Folder='%1' FallbackFolder='C:\Users\kushw\AppData\Local\Temp\FolderIconMenuTest_007764eb4b9c4f01bf75788ef800a3e4' Icon='..\red.ico'
+[2026-07-07 19:36:08] Skipping invalid folder token: %1
+[2026-07-07 19:36:08] Applied icon to: C:\Users\kushw\AppData\Local\Temp\FolderIconMenuTest_007764eb4b9c4f01bf75788ef800a3e4
+[2026-07-07 19:36:08] Completed. AppliedCount=1
+[2026-07-07 19:37:08] Started. Folder='%1' FallbackFolder='C:\Users\kushw\AppData\Local\Temp\FolderIconMenuTest_b01d5d17f92d469899a4adc28113f772' Icon='..\red.ico'
+[2026-07-07 19:37:08] Skipping invalid folder token: %1
+[2026-07-07 19:37:08] Applied icon to: C:\Users\kushw\AppData\Local\Temp\FolderIconMenuTest_b01d5d17f92d469899a4adc28113f772
+[2026-07-07 19:37:08] Completed. AppliedCount=1
+[2026-07-07 19:38:16] Started. Folder='C:\Users\kushw\Downloads\New folder (2)' FallbackFolder='C:\Users\kushw\Downloads\New folder (2)' Icon='C:\Users\kushw\OneDrive\Documents\Folder Icons\purple.ico'
+[2026-07-07 19:38:16] Applied icon to: C:\Users\kushw\Downloads\New folder (2)
+[2026-07-07 19:38:16] Completed. AppliedCount=1
+[2026-07-07 19:39:13] Started. Folder='C:\Users\kushw\Downloads\New folder (2)' FallbackFolder='C:\Users\kushw\Downloads\New folder (2)' Icon='C:\Users\kushw\OneDrive\Documents\Folder Icons\black.ico'
+[2026-07-07 19:39:14] Applied icon to: C:\Users\kushw\Downloads\New folder (2)
+[2026-07-07 19:39:14] Completed. AppliedCount=1
+[2026-07-07 19:39:52] Started. Folder='C:\Users\kushw\Downloads\fff\New folder (2)' FallbackFolder='C:\Users\kushw\Downloads\fff\New folder (2)' Icon='C:\Users\kushw\OneDrive\Documents\Folder Icons\pink.ico'
+[2026-07-07 19:39:52] Started. Folder='C:\Users\kushw\Downloads\fff\New folder' FallbackFolder='C:\Users\kushw\Downloads\fff\New folder' Icon='C:\Users\kushw\OneDrive\Documents\Folder Icons\pink.ico'
+[2026-07-07 19:39:52] ERROR: The process cannot access the file 'C:\Users\kushw\OneDrive\Documents\Folder Icons\FolderIconMenu-Starter\ApplyIcon.log' because it is being used by another process.
+[2026-07-07 19:39:52] Applied icon to: C:\Users\kushw\Downloads\fff\New folder (2)
+[2026-07-07 19:39:52] ERROR: The process cannot access the file 'C:\Users\kushw\OneDrive\Documents\Folder Icons\FolderIconMenu-Starter\ApplyIcon.log' because it is being used by another process.
+[2026-07-07 19:39:52] Completed. AppliedCount=1
+[2026-07-07 19:41:44] Started. Folder='%1' FallbackFolder='C:\Users\kushw\AppData\Local\Temp\FolderIconMenuTest_fd93503b59dd45e993073ef39cab0752' Icon='..\red.ico'
+[2026-07-07 19:42:02] Started. Folder='%1' FallbackFolder='C:\Users\kushw\AppData\Local\Temp\FolderIconMenuTest_f8ee372638f747a7aacbc770956cc5b8' Icon='..\red.ico'
+[2026-07-07 19:42:02] Skipping invalid folder token: %1
+[2026-07-07 19:42:02] Applied icon to: C:\Users\kushw\AppData\Local\Temp\FolderIconMenuTest_f8ee372638f747a7aacbc770956cc5b8
+[2026-07-07 19:42:03] Completed. AppliedCount=1
+[2026-07-07 19:42:26] Started. Folder='%1' FallbackFolder='C:\Users\kushw\AppData\Local\Temp\FolderIconMenuTest_55c33e80203446489ccc8149962d1a16' Icon='..\red.ico'
+[2026-07-07 19:42:26] Skipping invalid folder token: %1
+[2026-07-07 19:42:26] Applied icon to: C:\Users\kushw\AppData\Local\Temp\FolderIconMenuTest_55c33e80203446489ccc8149962d1a16
+[2026-07-07 19:42:26] Completed. AppliedCount=1
+[2026-07-07 19:42:52] Started. Folder='C:\Users\kushw\Downloads\fff\New folder (3)' FallbackFolder='C:\Users\kushw\Downloads\fff\New folder (3)' Icon='C:\Users\kushw\OneDrive\Documents\Folder Icons\purple.ico'
+[2026-07-07 19:42:52] Applied icon to: C:\Users\kushw\Downloads\fff\New folder (3)
+[2026-07-07 19:42:52] Completed. AppliedCount=1
+[2026-07-07 19:50:03] Started. Folder='C:\Users\kushw\Downloads\fff\New folder (3)' FallbackFolder='C:\Users\kushw\Downloads\fff\New folder (3)' Icon='C:\Users\kushw\OneDrive\Documents\Folder Icons\white.ico'
+[2026-07-07 19:53:35] Started. Folder='G:\Adobe Apps' FallbackFolder='G:\Adobe Apps' Icon='C:\Users\kushw\OneDrive\Documents\Folder Icons\blue.ico'
+[2026-07-07 19:53:35] Started. Folder='G:\Antigravity IDE' FallbackFolder='G:\Antigravity IDE' Icon='C:\Users\kushw\OneDrive\Documents\Folder Icons\blue.ico'
+[2026-07-07 19:53:35] Started. Folder='G:\Display Pilot 2' FallbackFolder='G:\Display Pilot 2' Icon='C:\Users\kushw\OneDrive\Documents\Folder Icons\blue.ico'
+[2026-07-07 19:53:35] Started. Folder='G:\WinRAR' FallbackFolder='G:\WinRAR' Icon='C:\Users\kushw\OneDrive\Documents\Folder Icons\blue.ico'
+[2026-07-07 19:53:35] Started. Folder='G:\OBS-Studio' FallbackFolder='G:\OBS-Studio' Icon='C:\Users\kushw\OneDrive\Documents\Folder Icons\blue.ico'
+[2026-07-07 19:53:53] Started. Folder='E:\Luts' FallbackFolder='E:\Luts' Icon='C:\Users\kushw\OneDrive\Documents\Folder Icons\black.ico'
+[2026-07-07 19:53:53] Applied icon to: E:\Luts
+[2026-07-07 19:53:54] Completed. AppliedCount=1
+[2026-07-07 19:54:02] Started. Folder='F:\Movie' FallbackFolder='F:\Movie' Icon='C:\Users\kushw\OneDrive\Documents\Folder Icons\green.ico'
+[2026-07-07 19:54:02] Started. Folder='F:\Satrunda' FallbackFolder='F:\Satrunda' Icon='C:\Users\kushw\OneDrive\Documents\Folder Icons\green.ico'
+[2026-07-07 19:54:02] Started. Folder='F:\OBS Records' FallbackFolder='F:\OBS Records' Icon='C:\Users\kushw\OneDrive\Documents\Folder Icons\green.ico'
+[2026-07-07 19:54:02] Applied icon to: F:\Movie
+[2026-07-07 19:54:02] Applied icon to: F:\OBS Records
+[2026-07-07 19:54:03] Completed. AppliedCount=1
+[2026-07-07 19:54:03] Completed. AppliedCount=1
+[2026-07-07 19:54:03] Completed. AppliedCount=1
